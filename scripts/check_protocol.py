@@ -25,15 +25,20 @@ def main():
     held=[(part,x) for part in ('val','test') for x in data[part]]
     scorer=rouge_scorer.RougeScorer(['rougeL'],use_stemmer=False)
     # Non-overlapping normalized tokens have ROUGE-L zero, so indexing preserves the exact maximum.
-    index=collections.defaultdict(set)
+    index=collections.defaultdict(set); held_counts=[]
     for i,(_,row) in enumerate(held):
-        for t in set(tokenize.tokenize(row['instruction'],None)): index[t].add(i)
+        counts=collections.Counter(tokenize.tokenize(row['instruction'],None)); held_counts.append(counts)
+        for t in counts: index[t].add(i)
     worst=[]; maximum=0.0
     for row in data['synth']:
+        query=collections.Counter(tokenize.tokenize(row['instruction'],None))
         candidates=set()
-        for t in set(tokenize.tokenize(row['instruction'],None)): candidates.update(index.get(t,()))
+        for t in query: candidates.update(index.get(t,()))
         best=(0.0,None,None)
         for i in candidates:
+            ref_counts=held_counts[i]
+            shared=sum((query & ref_counts).values())
+            if 2*shared/(sum(query.values())+sum(ref_counts.values())) <= best[0]: continue
             part, ref=held[i]; score=scorer.score(ref['instruction'],row['instruction'])['rougeL'].fmeasure
             if score>best[0]: best=(score,part,ref['id'])
         maximum=max(maximum,best[0])

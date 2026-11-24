@@ -2,3 +2,12 @@ __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
 .venv/
+.venv/
+checkpoints/
+logs/failed_attempt/
+logs/paused_synth_seed42.log
+logs/*.log
+logs/gpu1_temperature.csv
+preds/partial_before_fan_repair/
+preds/*.status
+__pycache__/

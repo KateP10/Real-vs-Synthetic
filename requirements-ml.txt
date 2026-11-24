@@ -1,0 +1,6 @@
+torch==2.5.1
+transformers==4.46.3
+peft==0.13.2
+accelerate==1.1.1
+rouge-score==0.1.2
+sacrebleu==2.4.3

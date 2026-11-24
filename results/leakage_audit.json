@@ -1,0 +1,18 @@
+{
+  "full_audit": true,
+  "threshold": 0.6,
+  "metric": "rouge-score 0.1.2 ROUGE-L F1, use_stemmer=False, instruction only",
+  "seed_errors": [],
+  "synth_count": 2000,
+  "expected_2000": true,
+  "max_rougeL_f1": 0.5925925925925927,
+  "violations": [],
+  "sha256": {
+    "train_pool": "22fe34b4eef1e3413e8746bb1ea3ca4528e9550b428a312161fb2c900c89de3a",
+    "val": "000e4f6e662b3923e0cc3113e58481f9526b9e2d00f1f4094dbbcae142ddf19c",
+    "test": "818a59f7b17025181f648daeda64e62aaa48255c49d434e784e3a250cecd6ae0",
+    "seeds": "a03851771e426fffb26f609d93ecaca8116b0e4c95a446196ee7332f29d5ed5f",
+    "synth": "0063a9c4770fd512a23df0f94f7ed010bf3ea08fe66ed884d0250a63fc6db725"
+  },
+  "passed": true
+}
