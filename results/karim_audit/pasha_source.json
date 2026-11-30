@@ -1,0 +1,7 @@
+{
+  "archive": "Final.zip",
+  "archive_sha256": "b6dc7b8a7825ee61ea39461c897d97fa11a8d092aae724803a9ab1d1ecc6f4a8",
+  "member": "results/metrics.csv",
+  "member_sha256": "b93f1af4acdf2075da45c303a81444bd344430e405b16c15782427c40f195af1",
+  "note": "Selected aggregates from participant 4, not independently recomputed in this audit."
+}
