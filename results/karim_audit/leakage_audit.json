@@ -1,0 +1,94 @@
+{
+  "full_audit": true,
+  "passed": true,
+  "threshold": 0.6,
+  "method": "ROUGE-L F1; NFKC, casefold, Unicode word tokens; no stemming; same fields; empty text skipped",
+  "sha256": {
+    "data/train_pool.jsonl": "22fe34b4eef1e3413e8746bb1ea3ca4528e9550b428a312161fb2c900c89de3a",
+    "data/train_real.jsonl": "1daedefd51054f369300b8fa4584bf3c0179fcd826df26242bf1fe6cf06e090b",
+    "data/val.jsonl": "000e4f6e662b3923e0cc3113e58481f9526b9e2d00f1f4094dbbcae142ddf19c",
+    "data/test.jsonl": "818a59f7b17025181f648daeda64e62aaa48255c49d434e784e3a250cecd6ae0",
+    "data/train_synth.jsonl": "0063a9c4770fd512a23df0f94f7ed010bf3ea08fe66ed884d0250a63fc6db725",
+    "seeds.jsonl": "a03851771e426fffb26f609d93ecaca8116b0e4c95a446196ee7332f29d5ed5f"
+  },
+  "synth_count": 2000,
+  "seed_count": 40,
+  "seed_errors": [],
+  "results": {
+    "instruction_val": {
+      "maximum": 0.5882352941176471,
+      "ids": [
+        "synth-270238ae81c87e32ac8e2803",
+        "real-008099"
+      ],
+      "violations_pairs": 0,
+      "nonempty_synth": 2000,
+      "nonempty_held": 1000
+    },
+    "instruction_test": {
+      "maximum": 0.5925925925925926,
+      "ids": [
+        "synth-15a236a5e83a1fc6c472b439",
+        "real-014115"
+      ],
+      "violations_pairs": 0,
+      "nonempty_synth": 2000,
+      "nonempty_held": 2000
+    },
+    "context_val": {
+      "maximum": 0.4084507042253521,
+      "ids": [
+        "synth-231f7845566116e0f7b988d4",
+        "real-005517"
+      ],
+      "violations_pairs": 0,
+      "nonempty_synth": 941,
+      "nonempty_held": 298
+    },
+    "context_test": {
+      "maximum": 0.4375,
+      "ids": [
+        "synth-db739e1bd7b348b2a0ffe640",
+        "real-003155"
+      ],
+      "violations_pairs": 0,
+      "nonempty_synth": 941,
+      "nonempty_held": 595
+    }
+  },
+  "real_input_overlaps": {
+    "val": {
+      "held_records": 5,
+      "distinct_inputs": 5,
+      "record_pairs": 7,
+      "held_ids": [
+        "real-008099",
+        "real-009274",
+        "real-009633",
+        "real-012420",
+        "real-013473"
+      ]
+    },
+    "test": {
+      "held_records": 14,
+      "distinct_inputs": 12,
+      "record_pairs": 18,
+      "held_ids": [
+        "real-002959",
+        "real-003382",
+        "real-003877",
+        "real-003915",
+        "real-005820",
+        "real-006022",
+        "real-008973",
+        "real-009040",
+        "real-009631",
+        "real-011299",
+        "real-011495",
+        "real-011803",
+        "real-013392",
+        "real-014397"
+      ]
+    }
+  }
+}
